@@ -1,0 +1,21 @@
+print("#하나만 출력합니다.")
+print("Hello python programming...!")
+print()
+
+print('"안녕하세요"')
+
+print("이름\t나이\t지역")
+
+print("안녕하세요"[0])
+print("안녕하세요"[-3])
+print(len("안녕하세요"))
+
+# string = input("안녕하세요 >")
+# print(string)
+# print(type(string))
+
+stringA = input("숫자입력 : ")
+intA = int(stringA)
+
+print(type(stringA))
+print(type(intA))
